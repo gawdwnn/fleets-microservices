@@ -1,0 +1,28 @@
+# Claude Code
+CLAUDE.md
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# Kubernetes
+*.kubeconfig
+kubeconfig
+*-secret.yaml
+*-secrets.yaml
+
+# Environment
+.env
+.env.local
